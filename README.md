@@ -11,7 +11,7 @@ Local: `npm install && npx vercel dev`.
 
 ## Structure
 - `public/` – `index.html`, `style.css`, `app.js`, `vendor/` (three.js, topojson, country outlines; no CDN at runtime)
-- `api/states.js` – OpenSky proxy; slims the payload and CDN-caches it for 30 s so all visitors share one upstream call
+- `api/states.js` – OpenSky proxy with automatic fallback to adsb.lol (no key; samples 40 regions of the world, so country names show as "Unknown"); slims the payload and CDN-caches it so all visitors share one upstream call
 - `api/aircraft.js`, `api/route.js` – adsbdb.com lookups (photo, type, route)
 - `api/metar.js` – airport weather report
 - `vercel.json` – security headers and caching

@@ -1,0 +1,18 @@
+{
+  "name": "skyline-flight-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Live 3D flight tracker on a globe, with a hardened Vercel serverless proxy.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "vendor": "node scripts/vendor.js",
+    "dev": "vercel dev",
+    "check": "node --check api/_lib.js && node --check api/states.js && node --check api/aircraft.js && node --check api/route.js && node --check api/metar.js && node --check public/app.js"
+  },
+  "devDependencies": {
+    "three": "0.128.0",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  }
+}

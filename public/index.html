@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Live 3D flight tracker: aircraft on an interactive globe with routes, airport traffic and weather radar.">
+<meta name="color-scheme" content="dark">
+<title>Skyline – Live 3D Flight Tracker</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="bar">
+  <div class="brand">Skyline<small>Live flights on a 3D globe</small></div>
+  <div class="box search"><input id="q" placeholder="Search callsign, e.g. BAW123" autocomplete="off" aria-label="Search callsign"><button id="go">Find</button></div>
+  <div class="box stat" id="status"><span class="dot"></span><span id="count">Loading…</span></div>
+  <div class="box"><select id="cf" aria-label="Filter by country"><option value="">All countries</option></select><select id="tf" aria-label="Filter by aircraft type"><option value="">All types</option><option value="jet">Jets</option><option value="light">Light aircraft</option><option value="heli">Helicopters</option><option value="other">Other</option></select></div>
+  <div class="sp"></div>
+  <div class="box"><button id="rad">Radar: off</button><button id="spin">Auto-rotate: on</button><button id="in" aria-label="Zoom in">+</button><button id="out" aria-label="Zoom out">−</button></div>
+</div>
+<div id="panel" class="box"><button id="x" aria-label="Close">✕</button><img id="ph" alt="Aircraft photo" referrerpolicy="no-referrer" hidden><h2 id="pc"></h2><div class="sub" id="pco"></div><dl id="pd"></dl><div id="mt"></div><div id="ex"></div><a id="pl" target="_blank" rel="noopener noreferrer">Open on FlightAware</a></div>
+<div class="legend box">Altitude<div class="ramp"></div><div><span>0</span><span>20,000 ft</span><span>40,000 ft</span></div></div>
+<div id="msg" class="box" hidden></div>
+
+<script src="/vendor/three.min.js"></script>
+<script src="/vendor/topojson-client.min.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

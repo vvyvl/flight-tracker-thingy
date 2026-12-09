@@ -1,13 +1,6 @@
-# Skyline – live 3D flight tracker
+live 3D flight tracker
 
 Aircraft on an interactive 3D globe with aircraft photos, routes, progress/ETA, trails, airport traffic boards, METAR and a weather-radar overlay. Static front end (`public/`) plus small serverless proxies (`api/`) that run on Vercel.
-
-## Deploy
-1. Push this folder to a GitHub repo.
-2. In Vercel: **Add New → Project → import the repo**. No framework, build command or output directory needed (leave defaults).
-3. Optional: add `OPENSKY_CLIENT_ID` / `OPENSKY_CLIENT_SECRET` (see `.env.example`) for higher OpenSky limits.
-
-Local: `npm install && npx vercel dev`.
 
 ## Structure
 - `public/` – `index.html`, `style.css`, `app.js`, `vendor/` (three.js, topojson, country outlines; no CDN at runtime)
